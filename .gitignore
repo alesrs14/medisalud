@@ -1,0 +1,16 @@
+.gradle/
+build/
+out/
+bin/
+logs/
+*.log
+*.json
+
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+*.db
+*.mv.db
+*.trace.db
