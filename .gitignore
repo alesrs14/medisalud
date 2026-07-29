@@ -14,5 +14,5 @@ logs/
 *.db
 *.mv.db
 *.trace.db
-./gradlew.bat
-./gradlew
+**/gradlew
+**/gradlew.bat
